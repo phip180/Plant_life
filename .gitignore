@@ -1,0 +1,13 @@
+# Local environment and editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated project analysis
+graphify-out/
+
+# Logs
+*.log
